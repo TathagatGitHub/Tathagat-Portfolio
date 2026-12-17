@@ -91,6 +91,26 @@
 <div class="metric"><b>Week → hours</b><span>Answers from campaign data</span></div>
 <div class="metric"><b>5 → 20+</b><span>Engineers, team I built</span></div>
 </div></div></section>
+<section class="band" id="platform" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><h2>The platform: how it fits together</h2><span class="mute">One client journey: plan, launch, measure, learn</span></div>
+<div class="portal">Client portal: each client signs in to its own workspace</div>
+<div class="lanes">
+<a class="lane" href="sm60.html"><span class="step">1 · Plan and activate</span><h3>SM60 AI agents</h3>
+<p>AI agents turn a client brief into a channel and tactical plan. People review and approve, then campaigns launch on Meta, DV360, Amazon and YouTube.</p>
+<p class="who">Clients sign in to manage their campaigns.</p><b class="res">3 months → 1 week</b><span class="go">SM60 case study →</span></a>
+<a class="lane" href="cloud-platform.html"><span class="step">2 · Collect and configure</span><h3>DCP data platform</h3>
+<p>.NET Core microservices pull ad-platform data and let teams and clients set up their reports. It replaced a Domo SaaS contract.</p>
+<p class="who">Clients sign in to manage their data and reports.</p><b class="res">$100K / year saved · 10+ teams</b><span class="go">Cloud case study →</span></a>
+<a class="lane" href="realtime-analytics.html"><span class="step">3 · Analyze and learn</span><h3>Fabric and Snowflake</h3>
+<p>Pipelines land in a Microsoft Fabric lakehouse for Power BI. Trade Desk data flows through AWS S3 and Snowpipe into Snowflake for plain-English Cortex answers.</p>
+<p class="who">Clients use Power BI, and the app and data are shared into their own Snowflake account.</p><b class="res">Week → hours</b><span class="go">Real-time analytics case study →</span></a>
+</div>
+<div class="loop"><span aria-hidden="true">↺</span> Performance data from the lakehouse feeds SM60's next tactical plan, so the platform learns from every campaign.</div>
+<div class="found">Shared foundation: Core AI services (RAG, MCP servers, APIM / AI Gateway) · per-client isolation and Entra ID sign-in · CI/CD and monitoring</div>
+<div class="plat-foot"><p><b>My role:</b> architect across all three lanes and the shared foundation.</p>
+<p><b>Back office:</b> invoice automation on Azure AI Foundry cut each invoice cycle from a week to 1–2 hours. <a href="invoice-processing.html">Invoice case study →</a></p>
+<p><b>Next step I'd take:</b> one AWS S3 landing zone for all incoming files, with Fabric and Snowflake pipelines both reading from it.</p></div>
+</div></section>
 <section class="band" id="work" style="padding-top:0"><div class="wrap">
 <div class="sec-head"><h2>Case studies</h2><span class="mute">Three AI solutions in production and the cloud platform under them</span></div>
 <div class="grid4"><article class="card"><div class="thumb" aria-hidden="true"><svg viewBox="0 0 680 430" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Sans, system-ui, sans-serif"  aria-label="SM60 architecture diagram">
